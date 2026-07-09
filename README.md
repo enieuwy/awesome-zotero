@@ -145,6 +145,9 @@ Community-maintained navigation to the Zotero 7 ecosystem. Focused on high-quali
 - [zotero-cli](https://github.com/dhondta/zotero-cli)
   Command-line tool built on Pyzotero. Filter items by criteria and export to CSV or Excel for batch cleanup and statistics.
 
+- [zotio](https://github.com/OrgMentem/zotio)
+  CLI for batch-auditing and fixing a Zotero library: retraction checks against Crossref's Retraction Watch data, `\cite{}`/`@citekey` verification against a LaTeX or Markdown manuscript, Better BibTeX citekey-conflict detection, tag-variant dedup with ready-to-run merges, DOI/abstract enrichment via CrossRef/OpenAlex/Unpaywall, and BibTeX/CSL-JSON collection export. Local-first reads (no API key), preview-first writes with an undo journal, and a `library health --fail-on` gate for CI.
+
 - [Zotero2MD](https://github.com/e-alizadeh/Zotero2MD)
   Fetches annotations and notes from Zotero and exports them as structured Markdown files, commonly used to integrate with Obsidian, Logseq, etc.
 
